@@ -4,16 +4,16 @@ import { site } from '../config/site';
 export default function LogoImage({ className = '', sizes = '(min-width:1024px) 520px, 90vw', eager = false, style }) {
   return (
     <img
-      src="/images/logo-960.jpg"
-      srcSet="/images/logo-480.jpg 480w, /images/logo-960.jpg 960w"
+      src="/images/logo-960.png"
+      srcSet="/images/logo-480.png 480w, /images/logo-960.png 960w"
       sizes={sizes}
-      alt={`${site.brand} logo — Fuel your body, feed your dreams`}
+      alt={`${site.brand} logo`}
       width="960"
-      height="902"
+      height="380"
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       style={style}
-      className={`logo-blend h-auto w-full select-none ${className}`}
+      className={`h-auto w-full select-none ${className}`}
     />
   );
 }

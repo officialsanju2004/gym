@@ -43,5 +43,3 @@
   }
 
 
-/* Logo artwork has a black background: "screen" makes it merge into the page background */
-.logo-blend { mix-blend-mode: screen; }
