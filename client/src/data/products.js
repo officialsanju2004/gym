@@ -160,6 +160,19 @@ const shapeFor = (category, name) => {
   return 'tub';
 };
 
+// Real photos (client/public/images/products/). Key = product slug, value = file name(s); the first one is the card image.
+const PRODUCT_IMAGES = {
+  'a-n-body-fuel-whey': ['a-n-body-fuel-whey.jpg'],
+  'mt-nitrotech': ['mt-nitrotech.jpg'],
+  'one-science-whey-creatine-free': ['one-science-whey-creatine-free.jpg'],
+  'myogenetix-whey-concentrate': ['myogenetix-whey-concentrate.jpg'],
+  'sintha-6': ['sintha-6.jpg'],
+  'v-s-complex-pro-whey-2kg': ['v-s-complex-pro-whey-2kg.jpg', 'v-s-complex-pro-whey-2kg-2.jpg'],
+  'army1-whey-2-27kg': ['army1-whey-2-27kg.jpg', 'army1-whey-2-27kg-2.jpg'],
+  'rc-pro-antium': ['rc-pro-antium.jpg'],
+  'mpn-anabolic-mass-gainer-4kg-bucket': ['mpn-anabolic-mass-gainer-4kg-bucket.jpg'],
+};
+
 const used = new Set();
 let n = 0;
 export const products = Object.entries(rows).flatMap(([category, list]) =>
@@ -209,9 +222,9 @@ export const products = Object.entries(rows).flatMap(([category, list]) =>
       discount: off,
       servings: servings ? Number(servings) : null,
       featured: FEATURED.includes(name),
-      // Optional real photo(s): add URLs here or drop files in client/public/images/products/<slug>.jpg
-      // If empty or the image fails to load, a generated pack illustration is shown instead.
-      images: [],
+      // Real photo(s) from PRODUCT_IMAGES above. If empty or the image fails to load,
+      // a generated pack illustration is shown instead.
+      images: (PRODUCT_IMAGES[slug] || []).map((f) => `/images/products/${f}`),
       shortDescription: `${category}${imported ? ' · Imported' : ''}${priced ? ` · ₹${retail.toLocaleString('en-IN')}` : ''}`,
       description: `${name}. ${blurbs[category]}${priced ? '' : ' The price is not fixed yet, so please ask us.'}`,
       features,
