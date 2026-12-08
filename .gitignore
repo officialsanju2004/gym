@@ -5,3 +5,7 @@ dist/
 !.env.example
 *.log
 .DS_Store
+
+# raw photos waiting to be processed
+client/photos-to-add/*
+!client/photos-to-add/.gitkeep

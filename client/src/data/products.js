@@ -161,17 +161,8 @@ const shapeFor = (category, name) => {
 };
 
 // Real photos (client/public/images/products/). Key = product slug, value = file name(s); the first one is the card image.
-const PRODUCT_IMAGES = {
-  'a-n-body-fuel-whey': ['a-n-body-fuel-whey.jpg'],
-  'mt-nitrotech': ['mt-nitrotech.jpg'],
-  'one-science-whey-creatine-free': ['one-science-whey-creatine-free.jpg'],
-  'myogenetix-whey-concentrate': ['myogenetix-whey-concentrate.jpg'],
-  'sintha-6': ['sintha-6.jpg'],
-  'v-s-complex-pro-whey-2kg': ['v-s-complex-pro-whey-2kg.jpg', 'v-s-complex-pro-whey-2kg-2.jpg'],
-  'army1-whey-2-27kg': ['army1-whey-2-27kg.jpg', 'army1-whey-2-27kg-2.jpg'],
-  'rc-pro-antium': ['rc-pro-antium.jpg'],
-  'mpn-anabolic-mass-gainer-4kg-bucket': ['mpn-anabolic-mass-gainer-4kg-bucket.jpg'],
-};
+// This list is rebuilt by client/scripts/add_product_photos.py — add photos with that script instead of editing by hand.
+import PRODUCT_IMAGES from './productImages.json';
 
 const used = new Set();
 let n = 0;
