@@ -1,0 +1,126 @@
+diff --git a/client/src/data/productImages.json b/client/src/data/productImages.json
+index 0ad7ab4..61a1f83 100644
+--- a/client/src/data/productImages.json
++++ b/client/src/data/productImages.json
+@@ -1,7 +1,4 @@
+ {
+-  "a-n-body-fuel-whey": [
+-    "a-n-body-fuel-whey.jpg"
+-  ],
+   "ab-isolate-creatine-multi-and-shaker-free": [
+     "ab-isolate-creatine-multi-and-shaker-free.jpg"
+   ],
+@@ -23,10 +20,6 @@
+   "army1-omega": [
+     "army1-omega.jpg"
+   ],
+-  "army1-whey-2-27kg": [
+-    "army1-whey-2-27kg.jpg",
+-    "army1-whey-2-27kg-2.jpg"
+-  ],
+   "atom-1kg": [
+     "atom-1kg.jpg"
+   ],
+@@ -78,12 +71,6 @@
+   "mb-fish-oil": [
+     "mb-fish-oil.jpg"
+   ],
+-  "mpn-anabolic-mass-gainer-4kg-bucket": [
+-    "mpn-anabolic-mass-gainer-4kg-bucket.jpg"
+-  ],
+-  "mt-nitrotech": [
+-    "mt-nitrotech.jpg"
+-  ],
+   "muscle-tech-81-s": [
+     "muscle-tech-81-s.jpg"
+   ],
+@@ -111,9 +98,6 @@
+   "myogenetix-massive-high-calorie-gainer": [
+     "myogenetix-massive-high-calorie-gainer.jpg"
+   ],
+-  "myogenetix-whey-concentrate": [
+-    "myogenetix-whey-concentrate.jpg"
+-  ],
+   "nitrotest": [
+     "nitrotest.jpg"
+   ],
+@@ -123,27 +107,18 @@
+   "on-65-s": [
+     "on-65-s.jpg"
+   ],
+-  "one-science-whey-creatine-free": [
+-    "one-science-whey-creatine-free.jpg"
+-  ],
+   "psycodelic": [
+     "psycodelic.jpg"
+   ],
+   "pwr1-thunder-storm": [
+     "pwr1-thunder-storm.jpg"
+   ],
+-  "rc-pro-antium": [
+-    "rc-pro-antium.jpg"
+-  ],
+   "schinoussa-300g": [
+     "schinoussa-300g.jpg"
+   ],
+   "schinoussa-new-zealand": [
+     "schinoussa-new-zealand.jpg"
+   ],
+-  "sintha-6": [
+-    "sintha-6.jpg"
+-  ],
+   "tf-gaint-3kg": [
+     "tf-gaint-3kg.jpg"
+   ],
+@@ -162,10 +137,6 @@
+   "tf-true-vita": [
+     "tf-true-vita.jpg"
+   ],
+-  "v-s-complex-pro-whey-2kg": [
+-    "v-s-complex-pro-whey-2kg.jpg",
+-    "v-s-complex-pro-whey-2kg-2.jpg"
+-  ],
+   "w-a-high-whey-protein": [
+     "w-a-high-whey-protein.jpg"
+   ],
+diff --git a/client/src/data/products.js b/client/src/data/products.js
+index e8067ff..5b8ebff 100644
+--- a/client/src/data/products.js
++++ b/client/src/data/products.js
+@@ -21,7 +21,7 @@ export const categoryMeta = {
+   'Nutrition & Vitamins': { icon: 'vitamin', blurb: 'Omega, multivitamins, wellness' },
+   'Oats': { icon: 'oats', blurb: 'High-protein oats' },
+ };
+-export const categories = Object.keys(categoryMeta);
++const allCategories = Object.keys(categoryMeta);
+ 
+ const rows = {
+   'Pre-Workout': [
+@@ -164,9 +164,15 @@ const shapeFor = (category, name) => {
+ // This list is rebuilt by client/scripts/add_product_photos.py — add photos with that script instead of editing by hand.
+ import PRODUCT_IMAGES from './productImages.json';
+ 
++/**
++ * true  -> products WITHOUT a real photo are hidden everywhere on the site.
++ * false -> every product is shown again (those without a photo get the generated pack art).
++ */
++export const HIDE_PRODUCTS_WITHOUT_PHOTO = true;
++
+ const used = new Set();
+ let n = 0;
+-export const products = Object.entries(rows).flatMap(([category, list]) =>
++const allProducts = Object.entries(rows).flatMap(([category, list]) =>
+   list.map(([name, imp, mrp, dealing, retail]) => {
+     let slug = slugify(name);
+     if (used.has(slug)) slug = `${slug}-${category === 'Creatine' ? 'creatine' : n}`;
+@@ -226,6 +232,10 @@ export const products = Object.entries(rows).flatMap(([category, list]) =>
+   })
+ );
+ 
++export const products = HIDE_PRODUCTS_WITHOUT_PHOTO ? allProducts.filter((x) => x.images.length > 0) : allProducts;
++// Only categories that still have at least one visible product.
++export const categories = allCategories.filter((c) => products.some((x) => x.category === c));
++
+ export const getProduct = (slug) => products.find((x) => x.slug === slug);
+ export const featuredProducts = products.filter((x) => x.featured);
+ export const countByCategory = Object.fromEntries(categories.map((c) => [c, products.filter((x) => x.category === c).length]));

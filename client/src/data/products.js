@@ -21,7 +21,7 @@ export const categoryMeta = {
   'Nutrition & Vitamins': { icon: 'vitamin', blurb: 'Omega, multivitamins, wellness' },
   'Oats': { icon: 'oats', blurb: 'High-protein oats' },
 };
-export const categories = Object.keys(categoryMeta);
+const allCategories = Object.keys(categoryMeta);
 
 const rows = {
   'Pre-Workout': [
@@ -164,9 +164,15 @@ const shapeFor = (category, name) => {
 // This list is rebuilt by client/scripts/add_product_photos.py — add photos with that script instead of editing by hand.
 import PRODUCT_IMAGES from './productImages.json';
 
+/**
+ * true  -> products WITHOUT a real photo are hidden everywhere on the site.
+ * false -> every product is shown again (those without a photo get the generated pack art).
+ */
+export const HIDE_PRODUCTS_WITHOUT_PHOTO = true;
+
 const used = new Set();
 let n = 0;
-export const products = Object.entries(rows).flatMap(([category, list]) =>
+const allProducts = Object.entries(rows).flatMap(([category, list]) =>
   list.map(([name, imp, mrp, dealing, retail]) => {
     let slug = slugify(name);
     if (used.has(slug)) slug = `${slug}-${category === 'Creatine' ? 'creatine' : n}`;
@@ -225,6 +231,10 @@ export const products = Object.entries(rows).flatMap(([category, list]) =>
     };
   })
 );
+
+export const products = HIDE_PRODUCTS_WITHOUT_PHOTO ? allProducts.filter((x) => x.images.length > 0) : allProducts;
+// Only categories that still have at least one visible product.
+export const categories = allCategories.filter((c) => products.some((x) => x.category === c));
 
 export const getProduct = (slug) => products.find((x) => x.slug === slug);
 export const featuredProducts = products.filter((x) => x.featured);
