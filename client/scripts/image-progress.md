@@ -74,3 +74,7 @@ Chrome (Claude in Chrome) processes each image and saves one ZIP per site to D:\
 - Added: ab-junglee, ab-isolate-creatine-multi-and-shaker-free, schinoussa-300g, schinoussa-new-zealand (2.3kg assumed from ₹11,500 price — confirm).
 - Skipped: con-cret-hcl-60-s (only 64- and 100-serving packs found).
 - Paused after this batch (push access to officialsanju2004/gym not available; delivered as ZIP).
+
+## Batch 2026-12-09 (13 more → 62 of 91)
+- Added: magnum-primer, myodrol-red, myodrol-black (Platinum black bottle), myogenetix-massive-high-calorie-gainer, wa-stanger, wa-bcaa, w-a-iso-rich, w-a-high-whey-protein, w-a-whey-blend, w-a-pro-mass-gainer, psycodelic (low-res), army1-omega, alpino-peanut-butter-32g-protein-1kg.
+- Skipped: dallaso-mostuosa-massa (promo graphics only), ab-whey-creatine-multi-and-shaker-free (no clean front packshot), avvatar-5kg-bucket (no 5kg pack exists online).

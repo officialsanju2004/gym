@@ -8,8 +8,8 @@ gnc,GNC,Pre-Workout,gnc.jpg,NO,
 ab-junglee,AB Junglee,Pre-Workout,ab-junglee.jpg,yes,supplemart.in packshot
 wb-blast-with-fat-burner,WB Blast (with fat Burner),Pre-Workout,wb-blast-with-fat-burner.jpg,NO,
 ben-gladiator,BEN Gladiator,Pre-Workout,ben-gladiator.jpg,NO,
-wa-stanger,WA Stanger,Pre-Workout,wa-stanger.jpg,NO,
-psycodelic,Psycodelic,Pre-Workout,psycodelic.jpg,NO,
+wa-stanger,WA Stanger,Pre-Workout,wa-stanger.jpg,yes,wel-ark.com Stranger 250g
+psycodelic,Psycodelic,Pre-Workout,psycodelic.jpg,yes,wavenutrition.in (low-res 500px)
 schinoussa-1kg,Schinoussa 1kg,Creatine,schinoussa-1kg.jpg,NO,
 schinoussa-300g,Schinoussa 300g,Creatine,schinoussa-300g.jpg,yes,nutritionvalley.in
 con-cret-hcl-60-s,Con-Cret HCL 60/s,Creatine,con-cret-hcl-60-s.jpg,NO,"skipped: only 64/100-serving packs found, need 60/s"
@@ -23,16 +23,16 @@ wb,WB,Creatine,wb.jpg,NO,
 amino-decanate,Amino Decanate,Amino Acids,amino-decanate.jpg,yes,
 hit,HIT,Amino Acids,hit.jpg,NO,
 bf-bcaa,BF BCAA,Amino Acids,bf-bcaa.jpg,yes,
-wa-bcaa,WA BCAA,Amino Acids,wa-bcaa.jpg,NO,
+wa-bcaa,WA BCAA,Amino Acids,wa-bcaa.jpg,yes,wel-ark.com Advance BCAA 250g
 v-s-l-arginine,V/s L-Arginine,Amino Acids,v-s-l-arginine.jpg,NO,
 musclife-l-carnitine,Musclife L-Carnitine,Amino Acids,musclife-l-carnitine.jpg,yes,
 ultra-l-carnitine,Ultra L-Carnitine,Amino Acids,ultra-l-carnitine.jpg,NO,
-army1-omega,Army1 Omega,Nutrition & Vitamins,army1-omega.jpg,NO,
+army1-omega,Army1 Omega,Nutrition & Vitamins,army1-omega.jpg,yes,army1.eu 120 caps
 now-omega-100-s,Now Omega 100/s,Nutrition & Vitamins,now-omega-100-s.jpg,yes,
 mb-fish-oil,MB Fish oil,Nutrition & Vitamins,mb-fish-oil.jpg,yes,
 ip-omega,IP Omega,Nutrition & Vitamins,ip-omega.jpg,yes,
 my-protein-omega,My Protein Omega,Nutrition & Vitamins,my-protein-omega.jpg,NO,
-magnum-primer,Magnum Primer,Nutrition & Vitamins,magnum-primer.jpg,NO,
+magnum-primer,Magnum Primer,Nutrition & Vitamins,magnum-primer.jpg,yes,magnumsupps.com 24-pack box
 illuminati-multi-test,Illuminati Multi Test,Nutrition & Vitamins,illuminati-multi-test.jpg,yes,
 musclemed-vitamin-t,MuscleMed Vitamin-T,Nutrition & Vitamins,musclemed-vitamin-t.jpg,yes,
 muscle-tech-fish-oil,Muscle Tech Fish Oil,Nutrition & Vitamins,muscle-tech-fish-oil.jpg,yes,
@@ -46,9 +46,9 @@ ben-zma,BEN ZMA,Nutrition & Vitamins,ben-zma.jpg,NO,
 tf-true-vita,TF True Vita,Nutrition & Vitamins,tf-true-vita.jpg,yes,
 tf-live-pro1500,TF Live Pro1500,Nutrition & Vitamins,tf-live-pro1500.jpg,yes,
 gnc-calcium-plus,GNC Calcium plus,Nutrition & Vitamins,gnc-calcium-plus.jpg,yes,
-dallaso-mostuosa-massa,Dallaso Mostuosa Massa,Gaining Products,dallaso-mostuosa-massa.jpg,NO,
-myodrol-red,MyoDrol Red,Gaining Products,myodrol-red.jpg,NO,
-myodrol-black,MyoDrol Black,Gaining Products,myodrol-black.jpg,NO,
+dallaso-mostuosa-massa,Dallaso Mostuosa Massa,Gaining Products,dallaso-mostuosa-massa.jpg,NO,skipped: brand site only has promo graphics on yellow
+myodrol-red,MyoDrol Red,Gaining Products,myodrol-red.jpg,yes,myogenetix.in Myodrol (red bottle)
+myodrol-black,MyoDrol Black,Gaining Products,myodrol-black.jpg,yes,myogenetix.in Myodrol Platinum (black bottle)
 musclife-muscle-matter,Musclife Muscle Matter,Gaining Products,musclife-muscle-matter.jpg,NO,
 schinoussa-new-zealand,Schinoussa New Zealand,Protein,schinoussa-new-zealand.jpg,yes,goodnessme.ca 2.3kg Swiss Chocolate (size assumed from price - confirm)
 illuminatti-isolate,Illuminatti Isolate,Protein,illuminatti-isolate.jpg,NO,
@@ -62,21 +62,21 @@ mt-nitrotech,MT Nitrotech,Protein,mt-nitrotech.jpg,yes,
 rc-pro-antium,RC Pro Antium,Protein,rc-pro-antium.jpg,yes,
 sintha-6,Sintha-6,Protein,sintha-6.jpg,yes,
 elev-tri-whey,Elev Tri Whey,Protein,elev-tri-whey.jpg,NO,
-ab-whey-creatine-multi-and-shaker-free,"AB Whey (Creatine, Multi & shaker free)",Protein,ab-whey-creatine-multi-and-shaker-free.jpg,NO,
+ab-whey-creatine-multi-and-shaker-free,"AB Whey (Creatine, Multi & shaker free)",Protein,ab-whey-creatine-multi-and-shaker-free.jpg,NO,skipped: Legender combo only has lifestyle/back shots
 ab-isolate-creatine-multi-and-shaker-free,"AB Isolate (Creatine, Multi & shaker free)",Protein,ab-isolate-creatine-multi-and-shaker-free.jpg,yes,supplemart.in combo box (free shaker+creatine+multi)
 bm-crude-whey,BM Crude Whey,Protein,bm-crude-whey.jpg,NO,
 nb-100-whey,NB 100% Whey,Protein,nb-100-whey.jpg,NO,
-w-a-iso-rich,W/A ISO Rich,Protein,w-a-iso-rich.jpg,NO,
-w-a-high-whey-protein,W/A High Whey Protein,Protein,w-a-high-whey-protein.jpg,NO,
-w-a-whey-blend,W/A Whey Blend,Protein,w-a-whey-blend.jpg,NO,
+w-a-iso-rich,W/A ISO Rich,Protein,w-a-iso-rich.jpg,yes,wel-ark.com
+w-a-high-whey-protein,W/A High Whey Protein,Protein,w-a-high-whey-protein.jpg,yes,wel-ark.com
+w-a-whey-blend,W/A Whey Blend,Protein,w-a-whey-blend.jpg,yes,wel-ark.com Gut Prime Whey Blend
 atom-1kg,Atom 1kg,Protein,atom-1kg.jpg,yes,
 gnc-yeast-protein,GNC Yeast Protein,Protein,gnc-yeast-protein.jpg,yes,
 tf-performance-whey-1kg,TF Performance Whey 1kg,Protein,tf-performance-whey-1kg.jpg,yes,
 tf-power-fuel-1kg,TF Power Fuel 1kg,Protein,tf-power-fuel-1kg.jpg,yes,
-avvatar-5kg-bucket,Avvatar 5kg Bucket,Mass Gainers,avvatar-5kg-bucket.jpg,NO,
+avvatar-5kg-bucket,Avvatar 5kg Bucket,Mass Gainers,avvatar-5kg-bucket.jpg,NO,skipped: no 5kg pack found (only 2kg/4.4lb)
 ip-heavy-weight-mass-gainer-3kg,IP Heavy Weight Mass Gainer 3kg,Mass Gainers,ip-heavy-weight-mass-gainer-3kg.jpg,yes,
 tf-gaint-3kg,TF Gaint 3kg,Mass Gainers,tf-gaint-3kg.jpg,yes,
-myogenetix-massive-high-calorie-gainer,MyoGenetix Massive High Calorie Gainer,Mass Gainers,myogenetix-massive-high-calorie-gainer.jpg,NO,
+myogenetix-massive-high-calorie-gainer,MyoGenetix Massive High Calorie Gainer,Mass Gainers,myogenetix-massive-high-calorie-gainer.jpg,yes,myogenetix.in 6lb red bag
 tf-gaint-5kg-bucket,TF Gaint 5kg Bucket,Mass Gainers,tf-gaint-5kg-bucket.jpg,yes,
 musclife-huge-gainer-3kg,Musclife Huge Gainer 3kg,Mass Gainers,musclife-huge-gainer-3kg.jpg,yes,
 musclife-bulko-mania-5kg-bucket,Musclife Bulko Mania 5kg Bucket,Mass Gainers,musclife-bulko-mania-5kg-bucket.jpg,yes,
@@ -84,9 +84,9 @@ wb-super-muscle-mass-gainer-3kg,WB Super Muscle Mass gainer 3kg,Mass Gainers,wb-
 ben-mass-gainer-3kg,BEN Mass Gainer 3kg,Mass Gainers,ben-mass-gainer-3kg.jpg,NO,
 mpn-anabolic-mass-gainer-4kg-bucket,MPN Anabolic Mass gainer 4kg Bucket,Mass Gainers,mpn-anabolic-mass-gainer-4kg-bucket.jpg,yes,Check: current photo label reads International Protein Anabolic Mass Gainer - confirm it is the MPN product
 muscle-garage-anabolic-mass-gainer-3kg,Muscle Garage Anabolic Mass gainer 3kg,Mass Gainers,muscle-garage-anabolic-mass-gainer-3kg.jpg,NO,
-w-a-pro-mass-gainer,W/A Pro Mass Gainer,Mass Gainers,w-a-pro-mass-gainer.jpg,NO,
+w-a-pro-mass-gainer,W/A Pro Mass Gainer,Mass Gainers,w-a-pro-mass-gainer.jpg,yes,wel-ark.com
 alpino-hp-oats-2kg-bucket,Alpino HP Oats 2kg Bucket,Oats,alpino-hp-oats-2kg-bucket.jpg,yes,
 alpino-hp-oats-1kg,Alpino HP Oats 1kg,Oats,alpino-hp-oats-1kg.jpg,yes,
-alpino-peanut-butter-32g-protein-1kg,Alpino Peanut Butter 32g protein 1kg,Oats,alpino-peanut-butter-32g-protein-1kg.jpg,NO,
+alpino-peanut-butter-32g-protein-1kg,Alpino Peanut Butter 32g protein 1kg,Oats,alpino-peanut-butter-32g-protein-1kg.jpg,yes,alpino.store Dark Chocolate Crunch (32g protein)
 health-ninja-kulfi-oats-1kg,Health Ninja Kulfi oats 1kg,Oats,health-ninja-kulfi-oats-1kg.jpg,NO,
 health-ninja-musli-1kg-strawberry-and-dark-chocolate,Health Ninja Musli 1kg (strawberry & Dark chocolate),Oats,health-ninja-musli-1kg-strawberry-and-dark-chocolate.jpg,NO,
